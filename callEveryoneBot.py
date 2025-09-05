@@ -2,7 +2,7 @@ import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = os.getenv("7605595830:AAH8TX_NDuU3nnn2QEiKwCPYWguYt90Q59U")
+TOKEN = os.getenv("BOT_TOKEN")
 
 async def everyone(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat_id = update.effective_chat.id
